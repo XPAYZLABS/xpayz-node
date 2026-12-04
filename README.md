@@ -3,9 +3,15 @@
 Server-side client for the XpayZ API: checkout sessions, deposit addresses, payments, payouts and webhook signature
 checks. No dependencies. Node.js 18 or later. ESM and CommonJS. TypeScript types included.
 
-```sh
-npm install @xpayz/node
-```
+## Installation
+
+Run one command in your Node.js or TypeScript project.
+
+| Package manager | Command |
+| --- | --- |
+| npm | `npm install @xpayz/node` |
+| Yarn | `yarn add @xpayz/node` |
+| pnpm | `pnpm add @xpayz/node` |
 
 ## Start
 
