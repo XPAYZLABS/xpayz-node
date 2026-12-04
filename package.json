@@ -1,0 +1,43 @@
+{
+  "name": "@xpayz/node",
+  "version": "0.1.1",
+  "description": "XpayZ API client for Node.js: checkout sessions, deposit addresses, payments, payouts and webhook signature checks.",
+  "license": "MIT",
+  "author": "XpayZ",
+  "homepage": "https://www.xpayz.com/docs#sdks",
+  "keywords": [
+    "xpayz",
+    "crypto",
+    "payments",
+    "usdt",
+    "usdc",
+    "checkout",
+    "webhooks",
+    "payment-gateway"
+  ],
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "main": "./dist/cjs/index.js",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/esm/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/esm/index.d.ts",
+        "default": "./dist/esm/index.js"
+      },
+      "require": {
+        "types": "./dist/cjs/index.d.ts",
+        "default": "./dist/cjs/index.js"
+      }
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "sideEffects": false,
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.json && tsc -p tsconfig.cjs.json && echo '{\"type\":\"commonjs\"}' > dist/cjs/package.json",
+    "test": "npm run build && node --test test/*.test.mjs"
+  }
+}
